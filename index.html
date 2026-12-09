@@ -14,14 +14,14 @@ nav a{margin-right:16px}
 <nav><a href="#vi">Tiếng Việt</a><a href="#en">English</a></nav>
 <section id="vi">
 <h1>Chính sách quyền riêng tư – Smart Note</h1>
-<p>Ngày hiệu lực: 14/11/2026 (cập nhật: Ghi chú bằng giọng nói, quảng cáo Google AdMob)</p>
+<p>Ngày hiệu lực: 10/12/2026 (cập nhật: quảng cáo khi mở ứng dụng, thông báo xin đồng ý quảng cáo và Tùy chọn quyền riêng tư)</p>
 <p>Smart Note (&quot;ứng dụng&quot;) là ứng dụng ghi chú hoạt động chủ yếu ngoại tuyến. Chính sách này mô tả chính xác những dữ liệu ứng dụng xử lý, nơi lưu trữ và các bên thứ ba có liên quan.</p>
 <h2>1. Tóm tắt</h2>
 <ul>
 <li>Không cần tạo tài khoản, không cần đăng nhập.</li>
 <li>Ghi chú, bảng, checklist, hình ảnh và nhắc việc được lưu trên thiết bị của bạn.</li>
 <li>Nhà phát triển không có máy chủ thu thập nội dung ghi chú và không bán dữ liệu.</li>
-<li>Bản Free hiển thị quảng cáo banner của Google AdMob; bản Pro không có quảng cáo. Nhà phát triển không dùng công cụ phân tích (analytics) riêng.</li>
+<li>Bản Free hiển thị quảng cáo của Google AdMob (banner và quảng cáo khi mở ứng dụng); bản Pro không có quảng cáo. Nhà phát triển không dùng công cụ phân tích (analytics) riêng.</li>
 </ul>
 <h2>2. Dữ liệu bạn tạo trong ứng dụng</h2>
 <ul>
@@ -32,7 +32,7 @@ nav a{margin-right:16px}
 <h2>3. Sao lưu</h2>
 <ul>
 <li>Sao lưu thủ công: khi bạn chọn &quot;Tạo bản sao lưu&quot;, ứng dụng tạo tệp .zip (gồm ghi chú, hình ảnh, nhắc việc) tại vị trí do bạn chọn (bộ nhớ máy, Google Drive…). Tệp này không được mã hoá; hãy lưu ở nơi an toàn.</li>
-<li>Sao lưu tự động của Android: nếu bạn bật sao lưu trên thiết bị, Android có thể sao lưu dữ liệu ứng dụng vào tài khoản Google Drive của bạn và tự khôi phục khi cài lại. Việc này do Google thực hiện theo cài đặt của bạn; bạn có thể tắt trong Cài đặt Android › Google › Sao lưu.</li>
+<li>Sao lưu tự động của Android: nếu bạn bật sao lưu trên thiết bị, Android có thể sao lưu dữ liệu ứng dụng vào tài khoản Google Drive của bạn và tự khôi phục khi cài lại. Việc này do Google thực hiện theo cài đặt của bạn; bạn có thể tắt trong Cài đặt Android › Google › Sao lưu. Lựa chọn đồng ý quảng cáo và dữ liệu tạm của SDK quảng cáo không nằm trong bản sao lưu này, nên trên thiết bị mới bạn sẽ được hỏi lại nếu khu vực của bạn yêu cầu.</li>
 </ul>
 <h2>4. Dịch thuật trên thiết bị (Google ML Kit)</h2>
 <ul>
@@ -49,9 +49,14 @@ nav a{margin-right:16px}
 </ul>
 <h2>6. Quảng cáo (Google AdMob – chỉ bản Free)</h2>
 <ul>
-<li>Bản Free hiển thị quảng cáo banner do Google AdMob cung cấp. Nội dung ghi chú KHÔNG được dùng cho quảng cáo và không được gửi tới AdMob.</li>
+<li>Bản Free hiển thị hai loại quảng cáo do Google AdMob cung cấp.</li>
+<li>Quảng cáo banner ở cuối màn hình (ẩn khi bàn phím đang mở).</li>
+<li>Quảng cáo toàn màn hình khi mở ứng dụng hoặc quay lại ứng dụng sau một lúc. Loại này không hiển thị ở lần mở đầu tiên sau khi cài và không hiển thị khi bạn đang soạn ghi chú, công việc hoặc nhắc việc.</li>
+<li>Nội dung ghi chú KHÔNG được dùng cho quảng cáo và không được gửi tới AdMob.</li>
 <li>Để hiển thị và đo lường quảng cáo, chống gian lận, SDK Google Mobile Ads có thể thu thập: mã quảng cáo của thiết bị (Advertising ID), địa chỉ IP và vị trí gần đúng suy ra từ IP, thông tin thiết bị, tương tác với quảng cáo và dữ liệu chẩn đoán. Dữ liệu này được xử lý bởi Google theo chính sách của Google: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
-<li>Tại khu vực yêu cầu (EEA, Vương quốc Anh, Thụy Sĩ…), ứng dụng hỏi sự đồng ý của bạn trước khi hiển thị quảng cáo cá nhân hoá.</li>
+<li>Thông báo xin đồng ý: ứng dụng dùng Google User Messaging Platform (UMP). Tại các khu vực mà Google xác định cần sự đồng ý (ví dụ Khu vực Kinh tế châu Âu, Vương quốc Anh, Thụy Sĩ), UMP hiển thị thông báo của Google trước khi ứng dụng tải quảng cáo. Ngôn ngữ của thông báo do Google lựa chọn.</li>
+<li>Lựa chọn của bạn được UMP lưu trên thiết bị và được Google Mobile Ads SDK áp dụng khi tải quảng cáo. Nếu bạn không đồng ý quảng cáo cá nhân hoá, Google vẫn có thể hiển thị quảng cáo không cá nhân hoá hoặc quảng cáo dùng dữ liệu hạn chế, theo lựa chọn của bạn và chính sách của Google.</li>
+<li>Thay đổi lựa chọn: khi Google yêu cầu, mục Cài đặt › Tùy chọn quyền riêng tư xuất hiện trong ứng dụng để bạn xem lại hoặc thay đổi lựa chọn bất cứ lúc nào.</li>
 <li>Bạn có thể đặt lại hoặc xoá mã quảng cáo trong Cài đặt Android › Google › Quảng cáo. Nâng cấp Pro để tắt hoàn toàn quảng cáo.</li>
 </ul>
 <h2>7. Mua gói Pro (Google Play)</h2>
@@ -77,23 +82,24 @@ nav a{margin-right:16px}
 <li>Vì nhà phát triển không lưu dữ liệu của bạn, không có dữ liệu nào ở phía nhà phát triển cần xoá.</li>
 </ul>
 <h2>12. Bảo mật</h2>
-<p>Dữ liệu nằm trong vùng lưu trữ riêng của ứng dụng, được Android bảo vệ và mã hoá khi thiết bị có khoá màn hình. Kết nối tới Google (tải mô hình, thanh toán) dùng HTTPS.</p>
+<p>Dữ liệu nằm trong vùng lưu trữ riêng của ứng dụng, được Android bảo vệ và mã hoá khi thiết bị có khoá màn hình. Kết nối tới Google (tải mô hình, thanh toán, quảng cáo) dùng HTTPS.</p>
 <h2>13. Thay đổi chính sách</h2>
 <p>Khi chính sách thay đổi, ngày hiệu lực ở đầu trang sẽ được cập nhật và thay đổi quan trọng sẽ được thông báo trong ứng dụng.</p>
 <h2>14. Liên hệ</h2>
 <p>Email: <a href="mailto:cao.nguyenkhac@gmail.com">cao.nguyenkhac@gmail.com</a></p>
+<hr>
 </section>
 <hr>
 <section id="en" lang="en">
 <h1>Privacy Policy – Smart Note</h1>
-<p>Effective date: November 14, 2026 (updated: Voice notes, Google AdMob ads)</p>
+<p>Effective date: December 10, 2026 (updated: app open ads, ad consent message and Privacy Options)</p>
 <p>Smart Note (&quot;the app&quot;) is a note-taking app that works primarily offline. This policy describes exactly what data the app processes, where it is stored and which third parties are involved.</p>
 <h2>1. Summary</h2>
 <ul>
 <li>No account and no sign-in required.</li>
 <li>Notes, tables, checklists, images and reminders are stored on your device.</li>
 <li>The developer does not operate servers that collect your note content and does not sell data.</li>
-<li>The Free version shows Google AdMob banner ads; Pro has no ads. The developer uses no analytics of its own.</li>
+<li>The Free version shows Google AdMob ads (banner and app open ads); Pro has no ads. The developer uses no analytics of its own.</li>
 </ul>
 <h2>2. Data you create</h2>
 <ul>
@@ -104,7 +110,7 @@ nav a{margin-right:16px}
 <h2>3. Backups</h2>
 <ul>
 <li>Manual backup: &quot;Create backup&quot; writes a .zip file (notes, images, reminders) to a location you choose (device storage, Google Drive…). The file is not encrypted; keep it somewhere safe.</li>
-<li>Android Auto Backup: if device backup is enabled, Android may back up app data to your Google Drive and restore it on reinstall. This is performed by Google according to your settings; you can turn it off in Android Settings › Google › Backup.</li>
+<li>Android Auto Backup: if device backup is enabled, Android may back up app data to your Google Drive and restore it on reinstall. This is performed by Google according to your settings; you can turn it off in Android Settings › Google › Backup. Your ad consent choices and the ads SDK&#x27;s temporary data are not included in this backup, so on a new device you will be asked again if your region requires it.</li>
 </ul>
 <h2>4. On-device translation (Google ML Kit)</h2>
 <ul>
@@ -121,9 +127,14 @@ nav a{margin-right:16px}
 </ul>
 <h2>6. Advertising (Google AdMob – Free version only)</h2>
 <ul>
-<li>The Free version shows banner ads provided by Google AdMob. Note content is NOT used for ads and is not sent to AdMob.</li>
+<li>The Free version shows two kinds of ads provided by Google AdMob.</li>
+<li>A banner ad at the bottom of the screen (hidden while the keyboard is open).</li>
+<li>A full-screen ad when you open the app or return to it after a while. It is not shown the first time you open the app after installing it, and never while you are editing a note, task or reminder.</li>
+<li>Note content is NOT used for ads and is not sent to AdMob.</li>
 <li>To serve and measure ads and prevent fraud, the Google Mobile Ads SDK may collect: the device advertising ID, IP address and approximate location derived from it, device information, ad interactions and diagnostics. Google processes this data under its policies: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
-<li>Where required (EEA, UK, Switzerland…), the app asks for your consent before showing personalized ads.</li>
+<li>Consent message: the app uses Google&#x27;s User Messaging Platform (UMP). In regions where Google determines that consent is required (for example the European Economic Area, the United Kingdom and Switzerland), UMP shows Google&#x27;s message before the app loads any ads. The language of that message is chosen by Google.</li>
+<li>Your choices are stored on your device by UMP and applied by the Google Mobile Ads SDK when ads are loaded. If you do not consent to personalized ads, Google may still show non-personalized ads or ads that use limited data, according to your choices and Google&#x27;s policies.</li>
+<li>Changing your choices: when Google requires it, a Settings › Privacy Options item appears in the app so you can review or change your choices at any time.</li>
 <li>You can reset or delete your advertising ID in Android Settings › Google › Ads. Upgrade to Pro to remove ads entirely.</li>
 </ul>
 <h2>7. Pro purchases (Google Play)</h2>
@@ -149,7 +160,7 @@ nav a{margin-right:16px}
 <li>Because the developer does not store your data, there is no developer-side data to delete.</li>
 </ul>
 <h2>12. Security</h2>
-<p>Data lives in the app&#x27;s private storage, protected by Android and encrypted when the device has a screen lock. Connections to Google (model downloads, billing) use HTTPS.</p>
+<p>Data lives in the app&#x27;s private storage, protected by Android and encrypted when the device has a screen lock. Connections to Google (model downloads, billing, ads) use HTTPS.</p>
 <h2>13. Changes</h2>
 <p>When this policy changes, the effective date above will be updated and significant changes will be announced in the app.</p>
 <h2>14. Contact</h2>
